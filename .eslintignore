@@ -1,0 +1,11 @@
+snapshot*
+node_modules
+temp*
+
+_site
+esm
+es
+lib
+dist
+cjs
+usage

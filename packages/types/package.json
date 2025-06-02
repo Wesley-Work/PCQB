@@ -1,0 +1,5 @@
+{
+  "name": "@we-socket/types",
+  "private": true,
+  "main": "index.ts"
+}
