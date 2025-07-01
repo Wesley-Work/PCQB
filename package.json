@@ -22,7 +22,7 @@
     "@we-socket/hooks": "workspace:^",
     "@we-socket/utils": "workspace:^",
     "@we-socket/types": "workspace:^",
-    "@babel/runtime": "^7.22.6",
+    "@babel/runtime": "^7.27.6",
     "dayjs": "1.11.10",
     "lodash-es": "^4.17.21"
   },
